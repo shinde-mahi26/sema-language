@@ -1,0 +1,318 @@
+{
+ "spec": "sema-0.2.1",
+ "note": "Collation order = codepoint order. v0.2.1 renumbers the extended letters into collation order (z,j,v,q -> E117-E11A); codepoint reassignment is permitted only before v1.0 freeze, after which Table 8 rule 'codepoints never reassigned' binds.",
+ "letters": [
+  {
+   "ascii": "a",
+   "name": "a",
+   "ipa": "a",
+   "pua": "U+E101",
+   "keyboard": "a",
+   "status": "core"
+  },
+  {
+   "ascii": "e",
+   "name": "e",
+   "ipa": "e",
+   "pua": "U+E102",
+   "keyboard": "e",
+   "status": "core"
+  },
+  {
+   "ascii": "i",
+   "name": "i",
+   "ipa": "i",
+   "pua": "U+E103",
+   "keyboard": "i",
+   "status": "core"
+  },
+  {
+   "ascii": "o",
+   "name": "o",
+   "ipa": "o",
+   "pua": "U+E104",
+   "keyboard": "o",
+   "status": "core"
+  },
+  {
+   "ascii": "u",
+   "name": "u",
+   "ipa": "u",
+   "pua": "U+E105",
+   "keyboard": "u",
+   "status": "core"
+  },
+  {
+   "ascii": "p",
+   "name": "pa",
+   "ipa": "p",
+   "pua": "U+E106",
+   "keyboard": "p",
+   "status": "core"
+  },
+  {
+   "ascii": "b",
+   "name": "ba",
+   "ipa": "b",
+   "pua": "U+E107",
+   "keyboard": "b",
+   "status": "core"
+  },
+  {
+   "ascii": "m",
+   "name": "ma",
+   "ipa": "m",
+   "pua": "U+E108",
+   "keyboard": "m",
+   "status": "core"
+  },
+  {
+   "ascii": "f",
+   "name": "fa",
+   "ipa": "f",
+   "pua": "U+E109",
+   "keyboard": "f",
+   "status": "core"
+  },
+  {
+   "ascii": "w",
+   "name": "wa",
+   "ipa": "w",
+   "pua": "U+E10A",
+   "keyboard": "w",
+   "status": "core"
+  },
+  {
+   "ascii": "t",
+   "name": "ta",
+   "ipa": "t",
+   "pua": "U+E10B",
+   "keyboard": "t",
+   "status": "core"
+  },
+  {
+   "ascii": "d",
+   "name": "da",
+   "ipa": "d",
+   "pua": "U+E10C",
+   "keyboard": "d",
+   "status": "core"
+  },
+  {
+   "ascii": "n",
+   "name": "na",
+   "ipa": "n",
+   "pua": "U+E10D",
+   "keyboard": "n",
+   "status": "core"
+  },
+  {
+   "ascii": "s",
+   "name": "sa",
+   "ipa": "s",
+   "pua": "U+E10E",
+   "keyboard": "s",
+   "status": "core"
+  },
+  {
+   "ascii": "c",
+   "name": "ca",
+   "ipa": "tʃ",
+   "pua": "U+E10F",
+   "keyboard": "c",
+   "status": "core"
+  },
+  {
+   "ascii": "x",
+   "name": "xa",
+   "ipa": "ʃ",
+   "pua": "U+E110",
+   "keyboard": "x",
+   "status": "core"
+  },
+  {
+   "ascii": "l",
+   "name": "la",
+   "ipa": "l",
+   "pua": "U+E111",
+   "keyboard": "l",
+   "status": "core"
+  },
+  {
+   "ascii": "r",
+   "name": "ra",
+   "ipa": "ɾ",
+   "pua": "U+E112",
+   "keyboard": "r",
+   "status": "core"
+  },
+  {
+   "ascii": "k",
+   "name": "ka",
+   "ipa": "k",
+   "pua": "U+E113",
+   "keyboard": "k",
+   "status": "core"
+  },
+  {
+   "ascii": "g",
+   "name": "ga",
+   "ipa": "g",
+   "pua": "U+E114",
+   "keyboard": "g",
+   "status": "core"
+  },
+  {
+   "ascii": "h",
+   "name": "ha",
+   "ipa": "h",
+   "pua": "U+E115",
+   "keyboard": "h",
+   "status": "core"
+  },
+  {
+   "ascii": "y",
+   "name": "ya",
+   "ipa": "j",
+   "pua": "U+E116",
+   "keyboard": "y",
+   "status": "core"
+  },
+  {
+   "ascii": "z",
+   "name": "za",
+   "ipa": "z",
+   "pua": "U+E117",
+   "keyboard": "z",
+   "status": "extended"
+  },
+  {
+   "ascii": "j",
+   "name": "ja",
+   "ipa": "dʒ",
+   "pua": "U+E118",
+   "keyboard": "j",
+   "status": "extended"
+  },
+  {
+   "ascii": "v",
+   "name": "va",
+   "ipa": "v",
+   "pua": "U+E119",
+   "keyboard": "v",
+   "status": "extended"
+  },
+  {
+   "ascii": "q",
+   "name": "qa",
+   "ipa": "ŋ",
+   "pua": "U+E11A",
+   "keyboard": "q",
+   "status": "extended"
+  }
+ ],
+ "digits": [
+  {
+   "ascii": "0",
+   "pua": "U+E120",
+   "keyboard": "0"
+  },
+  {
+   "ascii": "1",
+   "pua": "U+E121",
+   "keyboard": "1"
+  },
+  {
+   "ascii": "2",
+   "pua": "U+E122",
+   "keyboard": "2"
+  },
+  {
+   "ascii": "3",
+   "pua": "U+E123",
+   "keyboard": "3"
+  },
+  {
+   "ascii": "4",
+   "pua": "U+E124",
+   "keyboard": "4"
+  },
+  {
+   "ascii": "5",
+   "pua": "U+E125",
+   "keyboard": "5"
+  },
+  {
+   "ascii": "6",
+   "pua": "U+E126",
+   "keyboard": "6"
+  },
+  {
+   "ascii": "7",
+   "pua": "U+E127",
+   "keyboard": "7"
+  },
+  {
+   "ascii": "8",
+   "pua": "U+E128",
+   "keyboard": "8"
+  },
+  {
+   "ascii": "9",
+   "pua": "U+E129",
+   "keyboard": "9"
+  }
+ ],
+ "punctuation": [
+  {
+   "ascii": ".",
+   "name": "sentence bar",
+   "pua": "U+E130",
+   "keyboard": "."
+  },
+  {
+   "ascii": ",",
+   "name": "comma tick",
+   "pua": "U+E131",
+   "keyboard": ","
+  },
+  {
+   "ascii": "?",
+   "name": "question",
+   "pua": "U+E132",
+   "keyboard": "?"
+  },
+  {
+   "ascii": "!",
+   "name": "exclaim",
+   "pua": "U+E133",
+   "keyboard": "!"
+  },
+  {
+   "ascii": "«",
+   "name": "quote open",
+   "pua": "U+E134",
+   "keyboard": "\" (open)"
+  },
+  {
+   "ascii": "»",
+   "name": "quote close",
+   "pua": "U+E135",
+   "keyboard": "\" (close)"
+  },
+  {
+   "ascii": "-",
+   "name": "hyphen joiner",
+   "pua": "U+E136",
+   "keyboard": "-"
+  },
+  {
+   "ascii": "…",
+   "name": "ellipsis",
+   "pua": "U+E137",
+   "keyboard": "..."
+  }
+ ],
+ "collation": "a e i o u p b m f w t d n s c x l r k g h y z j v q",
+ "ascii_rule": "all 26 Latin letters a-z map 1:1; c=ch, x=sh, q=ng, v=extended /v/"
+}

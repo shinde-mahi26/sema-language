@@ -1,0 +1,328 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="1070" viewBox="0 0 1060 1070">
+<rect width="100%" height="100%" fill="#fdfcf8"/>
+<text x="20" y="40" font-family="sans-serif" font-size="26" fill="#1a1a2e">Seli Script v0.2 — Glyph Prototype Specimen (letters, sentence bar, digits)</text>
+<g transform="translate(15,60)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 25.0,90.0 L 75.0,90.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">a  </text>
+</g>
+<g transform="translate(145,60)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 25.0,82.0 L 75.0,82.0 L 75.0,110.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">e  </text>
+</g>
+<g transform="translate(275,60)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 50.0,68.0 L 50.0,116.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 50.0,68.0 L 51.3,66.8 L 52.5,65.8 L 53.8,64.9 L 55.1,64.1 L 56.4,63.5 L 57.8,63.0 L 59.1,62.7 L 60.5,62.5 L 61.9,62.4 L 63.3,62.5 L 64.7,62.8 L 66.1,63.1 L 67.6,63.6 L 69.0,64.3 L 70.5,65.1 L 72.0,66.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">i  </text>
+</g>
+<g transform="translate(405,60)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 77.0,90.0 L 76.5,95.3 L 74.9,100.3 L 72.4,105.0 L 69.1,109.1 L 65.0,112.4 L 60.3,114.9 L 55.3,116.5 L 50.0,117.0 L 44.7,116.5 L 39.7,114.9 L 35.0,112.4 L 30.9,109.1 L 27.6,105.0 L 25.1,100.3 L 23.5,95.3 L 23.0,90.0 L 23.5,84.7 L 25.1,79.7 L 27.6,75.0 L 30.9,70.9 L 35.0,67.6 L 39.7,65.1 L 44.7,63.5 L 50.0,63.0 L 55.3,63.5 L 60.3,65.1 L 65.0,67.6 L 69.1,70.9 L 72.4,75.0 L 74.9,79.7 L 76.5,84.7 L 77.0,90.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">o  </text>
+</g>
+<g transform="translate(535,60)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 26.0,66.0 L 26.0,98.0 L 26.0,98.0 L 26.1,100.4 L 26.4,102.7 L 26.8,104.8 L 27.5,106.8 L 28.3,108.5 L 29.4,110.2 L 30.6,111.7 L 32.0,113.0 L 33.6,114.2 L 35.4,115.2 L 37.3,116.0 L 39.5,116.8 L 41.8,117.3 L 44.4,117.7 L 47.1,117.9 L 50.0,118.0 L 50.0,118.0 L 52.9,117.9 L 55.6,117.7 L 58.2,117.3 L 60.5,116.8 L 62.7,116.0 L 64.6,115.2 L 66.4,114.2 L 68.0,113.0 L 69.4,111.7 L 70.6,110.2 L 71.7,108.5 L 72.5,106.8 L 73.2,104.8 L 73.6,102.7 L 73.9,100.4 L 74.0,98.0 L 74.0,66.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 50.0,86.0 L 50.0,112.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">u  </text>
+</g>
+<g transform="translate(665,60)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 22.0,120.0 L 22.0,55.0 L 22.0,55.0 L 22.1,51.0 L 22.4,47.3 L 23.0,43.8 L 23.8,40.6 L 24.7,37.6 L 25.9,34.9 L 27.4,32.4 L 29.0,30.2 L 30.9,28.3 L 32.9,26.6 L 35.2,25.2 L 37.8,24.1 L 40.5,23.2 L 43.4,22.5 L 46.6,22.1 L 50.0,22.0 L 50.0,22.0 L 53.4,22.1 L 56.6,22.5 L 59.5,23.2 L 62.2,24.1 L 64.8,25.2 L 67.1,26.6 L 69.1,28.3 L 71.0,30.2 L 72.6,32.4 L 74.1,34.9 L 75.3,37.6 L 76.2,40.6 L 77.0,43.8 L 77.6,47.3 L 77.9,51.0 L 78.0,55.0 L 78.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">p  pa</text>
+</g>
+<g transform="translate(795,60)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 22.0,120.0 L 22.0,55.0 L 22.0,55.0 L 22.1,51.0 L 22.4,47.3 L 23.0,43.8 L 23.8,40.6 L 24.7,37.6 L 25.9,34.9 L 27.4,32.4 L 29.0,30.2 L 30.9,28.3 L 32.9,26.6 L 35.2,25.2 L 37.8,24.1 L 40.5,23.2 L 43.4,22.5 L 46.6,22.1 L 50.0,22.0 L 50.0,22.0 L 53.4,22.1 L 56.6,22.5 L 59.5,23.2 L 62.2,24.1 L 64.8,25.2 L 67.1,26.6 L 69.1,28.3 L 71.0,30.2 L 72.6,32.4 L 74.1,34.9 L 75.3,37.6 L 76.2,40.6 L 77.0,43.8 L 77.6,47.3 L 77.9,51.0 L 78.0,55.0 L 78.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 14.0,45.0 L 98.0,45.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">b  ba</text>
+</g>
+<g transform="translate(925,60)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 22.0,120.0 L 22.0,55.0 L 22.0,55.0 L 22.1,51.0 L 22.4,47.3 L 23.0,43.8 L 23.8,40.6 L 24.7,37.6 L 25.9,34.9 L 27.4,32.4 L 29.0,30.2 L 30.9,28.3 L 32.9,26.6 L 35.2,25.2 L 37.8,24.1 L 40.5,23.2 L 43.4,22.5 L 46.6,22.1 L 50.0,22.0 L 50.0,22.0 L 53.4,22.1 L 56.6,22.5 L 59.5,23.2 L 62.2,24.1 L 64.8,25.2 L 67.1,26.6 L 69.1,28.3 L 71.0,30.2 L 72.6,32.4 L 74.1,34.9 L 75.3,37.6 L 76.2,40.6 L 77.0,43.8 L 77.6,47.3 L 77.9,51.0 L 78.0,55.0 L 78.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 105.0,33.0 L 104.7,35.9 L 103.9,38.7 L 102.5,41.3 L 100.6,43.6 L 98.3,45.5 L 95.7,46.9 L 92.9,47.7 L 90.0,48.0 L 87.1,47.7 L 84.3,46.9 L 81.7,45.5 L 79.4,43.6 L 77.5,41.3 L 76.1,38.7 L 75.3,35.9 L 75.0,33.0 L 75.3,30.1 L 76.1,27.3 L 77.5,24.7 L 79.4,22.4 L 81.7,20.5 L 84.3,19.1 L 87.1,18.3 L 90.0,18.0 L 92.9,18.3 L 95.7,19.1 L 98.3,20.5 L 100.6,22.4 L 102.5,24.7 L 103.9,27.3 L 104.7,30.1 L 105.0,33.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">m  ma</text>
+</g>
+<g transform="translate(15,260)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 22.0,120.0 L 22.0,55.0 L 22.0,55.0 L 22.1,51.0 L 22.4,47.3 L 23.0,43.8 L 23.8,40.6 L 24.7,37.6 L 25.9,34.9 L 27.4,32.4 L 29.0,30.2 L 30.9,28.3 L 32.9,26.6 L 35.2,25.2 L 37.8,24.1 L 40.5,23.2 L 43.4,22.5 L 46.6,22.1 L 50.0,22.0 L 50.0,22.0 L 53.4,22.1 L 56.6,22.5 L 59.5,23.2 L 62.2,24.1 L 64.8,25.2 L 67.1,26.6 L 69.1,28.3 L 71.0,30.2 L 72.6,32.4 L 74.1,34.9 L 75.3,37.6 L 76.2,40.6 L 77.0,43.8 L 77.6,47.3 L 77.9,51.0 L 78.0,55.0 L 78.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 40.0,12.0 L 98.0,72.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">f  fa</text>
+</g>
+<g transform="translate(145,260)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 22.0,120.0 L 22.0,55.0 L 22.0,55.0 L 22.1,51.0 L 22.4,47.3 L 23.0,43.8 L 23.8,40.6 L 24.7,37.6 L 25.9,34.9 L 27.4,32.4 L 29.0,30.2 L 30.9,28.3 L 32.9,26.6 L 35.2,25.2 L 37.8,24.1 L 40.5,23.2 L 43.4,22.5 L 46.6,22.1 L 50.0,22.0 L 50.0,22.0 L 53.4,22.1 L 56.6,22.5 L 59.5,23.2 L 62.2,24.1 L 64.8,25.2 L 67.1,26.6 L 69.1,28.3 L 71.0,30.2 L 72.6,32.4 L 74.1,34.9 L 75.3,37.6 L 76.2,40.6 L 77.0,43.8 L 77.6,47.3 L 77.9,51.0 L 78.0,55.0 L 78.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 34.0,40.0 L 36.0,36.2 L 38.0,33.0 L 40.0,30.2 L 42.0,28.0 L 44.0,26.2 L 46.0,25.0 L 48.0,24.2 L 50.0,24.0 L 52.0,24.2 L 54.0,25.0 L 56.0,26.2 L 58.0,28.0 L 60.0,30.2 L 62.0,33.0 L 64.0,36.2 L 66.0,40.0 L 66.0,40.0 L 68.0,43.8 L 70.0,47.0 L 72.0,49.8 L 74.0,52.0 L 76.0,53.8 L 78.0,55.0 L 80.0,55.8 L 82.0,56.0 L 84.0,55.8 L 86.0,55.0 L 88.0,53.8 L 90.0,52.0 L 92.0,49.8 L 94.0,47.0 L 96.0,43.8 L 98.0,40.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">w  wa</text>
+</g>
+<g transform="translate(275,260)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 30.0,22.0 L 30.0,120.0 L 72.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">t  ta</text>
+</g>
+<g transform="translate(405,260)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 30.0,22.0 L 30.0,120.0 L 72.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 22.0,45.0 L 98.0,45.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">d  da</text>
+</g>
+<g transform="translate(535,260)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 30.0,22.0 L 30.0,120.0 L 72.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 95.0,33.0 L 94.7,35.9 L 93.9,38.7 L 92.5,41.3 L 90.6,43.6 L 88.3,45.5 L 85.7,46.9 L 82.9,47.7 L 80.0,48.0 L 77.1,47.7 L 74.3,46.9 L 71.7,45.5 L 69.4,43.6 L 67.5,41.3 L 66.1,38.7 L 65.3,35.9 L 65.0,33.0 L 65.3,30.1 L 66.1,27.3 L 67.5,24.7 L 69.4,22.4 L 71.7,20.5 L 74.3,19.1 L 77.1,18.3 L 80.0,18.0 L 82.9,18.3 L 85.7,19.1 L 88.3,20.5 L 90.6,22.4 L 92.5,24.7 L 93.9,27.3 L 94.7,30.1 L 95.0,33.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">n  na</text>
+</g>
+<g transform="translate(665,260)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 30.0,22.0 L 30.0,120.0 L 72.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 36.0,12.0 L 94.0,72.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">s  sa</text>
+</g>
+<g transform="translate(795,260)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 30.0,22.0 L 30.0,120.0 L 72.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 22.0,45.0 L 98.0,45.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 44.0,12.0 L 96.0,72.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">c  ca (ch)</text>
+</g>
+<g transform="translate(925,260)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 30.0,22.0 L 30.0,120.0 L 72.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 36.0,12.0 L 80.0,62.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 56.0,12.0 L 98.0,58.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">x  xa (sh)</text>
+</g>
+<g transform="translate(15,460)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 30.0,22.0 L 30.0,120.0 L 72.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 72.0,116.0 L 73.6,112.5 L 75.2,109.4 L 76.9,106.9 L 78.5,104.8 L 80.1,103.1 L 81.8,101.9 L 83.4,101.2 L 85.0,101.0 L 86.6,101.2 L 88.2,101.9 L 89.9,103.1 L 91.5,104.8 L 93.1,106.9 L 94.8,109.4 L 96.4,112.5 L 98.0,116.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">l  la</text>
+</g>
+<g transform="translate(145,460)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 30.0,22.0 L 30.0,120.0 L 72.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 30.0,78.0 L 70.0,56.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">r  ra</text>
+</g>
+<g transform="translate(275,460)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 36.0,120.0 L 36.0,48.0 L 36.0,48.0 L 36.1,44.9 L 36.3,41.9 L 36.8,39.2 L 37.4,36.6 L 38.1,34.3 L 39.1,32.2 L 40.2,30.2 L 41.5,28.5 L 43.0,27.0 L 44.6,25.7 L 46.4,24.5 L 48.4,23.6 L 50.5,22.9 L 52.8,22.4 L 55.3,22.1 L 58.0,22.0 L 58.0,22.0 L 60.2,22.1 L 62.3,22.2 L 64.3,22.6 L 66.1,23.0 L 67.9,23.6 L 69.5,24.2 L 71.1,25.1 L 72.5,26.0 L 73.8,27.1 L 75.0,28.2 L 76.1,29.6 L 77.1,31.0 L 78.0,32.6 L 78.8,34.2 L 79.4,36.1 L 80.0,38.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">k  ka</text>
+</g>
+<g transform="translate(405,460)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 36.0,120.0 L 36.0,48.0 L 36.0,48.0 L 36.1,44.9 L 36.3,41.9 L 36.8,39.2 L 37.4,36.6 L 38.1,34.3 L 39.1,32.2 L 40.2,30.2 L 41.5,28.5 L 43.0,27.0 L 44.6,25.7 L 46.4,24.5 L 48.4,23.6 L 50.5,22.9 L 52.8,22.4 L 55.3,22.1 L 58.0,22.0 L 58.0,22.0 L 60.2,22.1 L 62.3,22.2 L 64.3,22.6 L 66.1,23.0 L 67.9,23.6 L 69.5,24.2 L 71.1,25.1 L 72.5,26.0 L 73.8,27.1 L 75.0,28.2 L 76.1,29.6 L 77.1,31.0 L 78.0,32.6 L 78.8,34.2 L 79.4,36.1 L 80.0,38.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 20.0,48.0 L 98.0,48.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">g  ga</text>
+</g>
+<g transform="translate(535,460)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 36.0,120.0 L 36.0,48.0 L 36.0,48.0 L 36.1,44.9 L 36.3,41.9 L 36.8,39.2 L 37.4,36.6 L 38.1,34.3 L 39.1,32.2 L 40.2,30.2 L 41.5,28.5 L 43.0,27.0 L 44.6,25.7 L 46.4,24.5 L 48.4,23.6 L 50.5,22.9 L 52.8,22.4 L 55.3,22.1 L 58.0,22.0 L 58.0,22.0 L 60.2,22.1 L 62.3,22.2 L 64.3,22.6 L 66.1,23.0 L 67.9,23.6 L 69.5,24.2 L 71.1,25.1 L 72.5,26.0 L 73.8,27.1 L 75.0,28.2 L 76.1,29.6 L 77.1,31.0 L 78.0,32.6 L 78.8,34.2 L 79.4,36.1 L 80.0,38.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 46.0,12.0 L 98.0,70.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">h  ha</text>
+</g>
+<g transform="translate(665,460)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 30.0,22.0 L 30.0,120.0 L 72.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 60.0,26.0 L 61.2,24.1 L 62.5,22.5 L 63.8,21.1 L 65.0,20.0 L 66.2,19.1 L 67.5,18.5 L 68.8,18.1 L 70.0,18.0 L 71.2,18.1 L 72.5,18.5 L 73.8,19.1 L 75.0,20.0 L 76.2,21.1 L 77.5,22.5 L 78.8,24.1 L 80.0,26.0 L 80.0,26.0 L 81.2,27.9 L 82.5,29.5 L 83.8,30.9 L 85.0,32.0 L 86.2,32.9 L 87.5,33.5 L 88.8,33.9 L 90.0,34.0 L 91.2,33.9 L 92.5,33.5 L 93.8,32.9 L 95.0,32.0 L 96.2,30.9 L 97.5,29.5 L 98.8,27.9 L 100.0,26.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">y  </text>
+</g>
+<g transform="translate(795,460)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 30.0,22.0 L 30.0,120.0 L 72.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 36.0,12.0 L 94.0,72.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 40.0,90.0 L 98.0,90.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">z  za*</text>
+</g>
+<g transform="translate(925,460)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 30.0,22.0 L 30.0,120.0 L 72.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 22.0,45.0 L 98.0,45.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 44.0,12.0 L 96.0,72.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 98.0,28.0 L 97.8,30.0 L 97.2,31.8 L 96.3,33.6 L 95.1,35.1 L 93.6,36.3 L 91.8,37.2 L 90.0,37.8 L 88.0,38.0 L 86.0,37.8 L 84.2,37.2 L 82.4,36.3 L 80.9,35.1 L 79.7,33.6 L 78.8,31.8 L 78.2,30.0 L 78.0,28.0 L 78.2,26.0 L 78.8,24.2 L 79.7,22.4 L 80.9,20.9 L 82.4,19.7 L 84.2,18.8 L 86.0,18.2 L 88.0,18.0 L 90.0,18.2 L 91.8,18.8 L 93.6,19.7 L 95.1,20.9 L 96.3,22.4 L 97.2,24.2 L 97.8,26.0 L 98.0,28.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">j  ja*</text>
+</g>
+<g transform="translate(15,660)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 22.0,120.0 L 22.0,55.0 L 22.0,55.0 L 22.1,51.0 L 22.4,47.3 L 23.0,43.8 L 23.8,40.6 L 24.7,37.6 L 25.9,34.9 L 27.4,32.4 L 29.0,30.2 L 30.9,28.3 L 32.9,26.6 L 35.2,25.2 L 37.8,24.1 L 40.5,23.2 L 43.4,22.5 L 46.6,22.1 L 50.0,22.0 L 50.0,22.0 L 53.4,22.1 L 56.6,22.5 L 59.5,23.2 L 62.2,24.1 L 64.8,25.2 L 67.1,26.6 L 69.1,28.3 L 71.0,30.2 L 72.6,32.4 L 74.1,34.9 L 75.3,37.6 L 76.2,40.6 L 77.0,43.8 L 77.6,47.3 L 77.9,51.0 L 78.0,55.0 L 78.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 40.0,12.0 L 98.0,72.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 10.0,104.0 L 98.0,104.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">v  va*</text>
+</g>
+<g transform="translate(145,660)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 36.0,120.0 L 36.0,48.0 L 36.0,48.0 L 36.1,44.9 L 36.3,41.9 L 36.8,39.2 L 37.4,36.6 L 38.1,34.3 L 39.1,32.2 L 40.2,30.2 L 41.5,28.5 L 43.0,27.0 L 44.6,25.7 L 46.4,24.5 L 48.4,23.6 L 50.5,22.9 L 52.8,22.4 L 55.3,22.1 L 58.0,22.0 L 58.0,22.0 L 60.2,22.1 L 62.3,22.2 L 64.3,22.6 L 66.1,23.0 L 67.9,23.6 L 69.5,24.2 L 71.1,25.1 L 72.5,26.0 L 73.8,27.1 L 75.0,28.2 L 76.1,29.6 L 77.1,31.0 L 78.0,32.6 L 78.8,34.2 L 79.4,36.1 L 80.0,38.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 99.0,46.0 L 98.7,48.9 L 97.9,51.7 L 96.5,54.3 L 94.6,56.6 L 92.3,58.5 L 89.7,59.9 L 86.9,60.7 L 84.0,61.0 L 81.1,60.7 L 78.3,59.9 L 75.7,58.5 L 73.4,56.6 L 71.5,54.3 L 70.1,51.7 L 69.3,48.9 L 69.0,46.0 L 69.3,43.1 L 70.1,40.3 L 71.5,37.7 L 73.4,35.4 L 75.7,33.5 L 78.3,32.1 L 81.1,31.3 L 84.0,31.0 L 86.9,31.3 L 89.7,32.1 L 92.3,33.5 L 94.6,35.4 L 96.5,37.7 L 97.9,40.3 L 98.7,43.1 L 99.0,46.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">q  qa (ng)*</text>
+</g>
+<g transform="translate(275,660)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 50.0,20.0 L 50.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 38.0,120.0 L 62.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">.  sent. bar</text>
+</g>
+<g transform="translate(405,660)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 12.0,120.0 L 88.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 70.0,92.0 L 69.6,95.9 L 68.5,99.7 L 66.6,103.1 L 64.1,106.1 L 61.1,108.6 L 57.7,110.5 L 53.9,111.6 L 50.0,112.0 L 46.1,111.6 L 42.3,110.5 L 38.9,108.6 L 35.9,106.1 L 33.4,103.1 L 31.5,99.7 L 30.4,95.9 L 30.0,92.0 L 30.4,88.1 L 31.5,84.3 L 33.4,80.9 L 35.9,77.9 L 38.9,75.4 L 42.3,73.5 L 46.1,72.4 L 50.0,72.0 L 53.9,72.4 L 57.7,73.5 L 61.1,75.4 L 64.1,77.9 L 66.6,80.9 L 68.5,84.3 L 69.6,88.1 L 70.0,92.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 34.0,92.0 L 66.0,92.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">0  </text>
+</g>
+<g transform="translate(535,660)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 12.0,120.0 L 88.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 50.0,70.0 L 50.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">1  </text>
+</g>
+<g transform="translate(665,660)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 12.0,120.0 L 88.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 38.0,70.0 L 38.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 62.0,70.0 L 62.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">2  </text>
+</g>
+<g transform="translate(795,660)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 12.0,120.0 L 88.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 30.0,70.0 L 30.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 50.0,70.0 L 50.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 70.0,70.0 L 70.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">3  </text>
+</g>
+<g transform="translate(925,660)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 12.0,120.0 L 88.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 26.0,70.0 L 26.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 42.0,70.0 L 42.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 58.0,70.0 L 58.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 74.0,70.0 L 74.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">4  </text>
+</g>
+<g transform="translate(15,860)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 12.0,120.0 L 88.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 26.0,70.0 L 26.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 26.0,70.0 L 74.0,70.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 74.0,70.0 L 74.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">5  </text>
+</g>
+<g transform="translate(145,860)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 12.0,120.0 L 88.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 26.0,70.0 L 26.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 26.0,70.0 L 74.0,70.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 74.0,70.0 L 74.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 50.0,22.0 L 50.0,70.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">6  </text>
+</g>
+<g transform="translate(275,860)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 12.0,120.0 L 88.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 26.0,70.0 L 26.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 26.0,70.0 L 74.0,70.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 74.0,70.0 L 74.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 34.0,22.0 L 34.0,70.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 66.0,22.0 L 66.0,70.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">7  </text>
+</g>
+<g transform="translate(405,860)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 12.0,120.0 L 88.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 26.0,70.0 L 26.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 26.0,70.0 L 74.0,70.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 74.0,70.0 L 74.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 24.0,22.0 L 24.0,70.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 50.0,22.0 L 50.0,70.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 76.0,22.0 L 76.0,70.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">8  </text>
+</g>
+<g transform="translate(535,860)">
+<rect x="0" y="0" width="100" height="140" fill="none" stroke="#ddd" stroke-width="1"/>
+<line x1="0" y1="120" x2="100" y2="120" stroke="#c9c9e0" stroke-width="1"/>
+<line x1="0" y1="60" x2="100" y2="60" stroke="#eee" stroke-width="1"/>
+<path d="M 12.0,120.0 L 88.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 26.0,70.0 L 26.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 26.0,70.0 L 74.0,70.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 74.0,70.0 L 74.0,120.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 20.0,22.0 L 20.0,70.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 40.0,22.0 L 40.0,70.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 60.0,22.0 L 60.0,70.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 80.0,22.0 L 80.0,70.0" fill="none" stroke="#1a1a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="168" text-anchor="middle" font-family="monospace" font-size="18" fill="#444">9  </text>
+</g>
+<text x="20" y="1055" font-family="sans-serif" font-size="14" fill="#777">* = extended letter. Vowels are x-height (short); consonants full height; all manner marks attach top/right (Right-Side Rule). Digits sit on a drawn baseline bar.</text>
+</svg>

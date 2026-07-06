@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use Sema, please cite it as below. Attribution is appreciated but not required (CC0)."
+title: "Sema: an open, auditable bridge language and the Seli script"
+version: 0.2.1
+date-released: 2026-07-05
+license: CC0-1.0
+type: dataset
+authors:
+  - name: "The Sema Project Contributors"
+abstract: "A constructed bridge language with a one-sound-one-symbol featural script (Seli), zero-exception grammar, a machine-validatable Strict register, and a lexicon governed by enforced family quotas and a dangerous-minimal-pair ban."

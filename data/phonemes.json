@@ -1,0 +1,332 @@
+{
+ "spec": "sema-0.2.1",
+ "vowels": [
+  {
+   "id": "V01",
+   "ascii": "a",
+   "ipa": "a",
+   "simple": "ah",
+   "example": "Spanish casa, Hindi kal",
+   "difficulty": "easy",
+   "status": "core",
+   "reason": "universal"
+  },
+  {
+   "id": "V02",
+   "ascii": "e",
+   "ipa": "e",
+   "simple": "eh",
+   "example": "Spanish mesa, French ete",
+   "difficulty": "easy",
+   "status": "core",
+   "reason": "universal"
+  },
+  {
+   "id": "V03",
+   "ascii": "i",
+   "ipa": "i",
+   "simple": "ee",
+   "example": "English see, Hindi ii",
+   "difficulty": "easy",
+   "status": "core",
+   "reason": "universal"
+  },
+  {
+   "id": "V04",
+   "ascii": "o",
+   "ipa": "o",
+   "simple": "oh",
+   "example": "Spanish no, Swahili moto",
+   "difficulty": "easy",
+   "status": "core",
+   "reason": "universal"
+  },
+  {
+   "id": "V05",
+   "ascii": "u",
+   "ipa": "u",
+   "simple": "oo",
+   "example": "English food, Japanese u",
+   "difficulty": "easy",
+   "status": "core",
+   "reason": "universal"
+  }
+ ],
+ "consonants": [
+  {
+   "id": "C01",
+   "ascii": "p",
+   "ipa": "p",
+   "simple": "p",
+   "example": "spin; Hindi pa",
+   "difficulty": "easy",
+   "status": "core",
+   "reason": "universal stop; p/b contrast mandatory in all registers (v0.2)"
+  },
+  {
+   "id": "C02",
+   "ascii": "b",
+   "ipa": "b",
+   "simple": "b",
+   "example": "ball; Arabic ba",
+   "difficulty": "easy",
+   "status": "core",
+   "reason": "universal"
+  },
+  {
+   "id": "C03",
+   "ascii": "t",
+   "ipa": "t",
+   "simple": "t",
+   "example": "stop; Spanish tres",
+   "difficulty": "easy",
+   "status": "core",
+   "reason": "universal"
+  },
+  {
+   "id": "C04",
+   "ascii": "d",
+   "ipa": "d",
+   "simple": "d",
+   "example": "day; Hindi da",
+   "difficulty": "easy",
+   "status": "core",
+   "reason": "universal"
+  },
+  {
+   "id": "C05",
+   "ascii": "k",
+   "ipa": "k",
+   "simple": "k",
+   "example": "sky; Arabic kaf",
+   "difficulty": "easy",
+   "status": "core",
+   "reason": "universal"
+  },
+  {
+   "id": "C06",
+   "ascii": "g",
+   "ipa": "g",
+   "simple": "g",
+   "example": "go; Swahili gani",
+   "difficulty": "easy",
+   "status": "core",
+   "reason": "near-universal"
+  },
+  {
+   "id": "C07",
+   "ascii": "m",
+   "ipa": "m",
+   "simple": "m",
+   "example": "mother",
+   "difficulty": "easy",
+   "status": "core",
+   "reason": "universal"
+  },
+  {
+   "id": "C08",
+   "ascii": "n",
+   "ipa": "n",
+   "simple": "n",
+   "example": "no",
+   "difficulty": "easy",
+   "status": "core",
+   "reason": "universal; only legal coda"
+  },
+  {
+   "id": "C09",
+   "ascii": "f",
+   "ipa": "f",
+   "simple": "f",
+   "example": "fan; Arabic fa",
+   "difficulty": "easy",
+   "status": "core",
+   "reason": "near-universal"
+  },
+  {
+   "id": "C10",
+   "ascii": "s",
+   "ipa": "s",
+   "simple": "s",
+   "example": "sun",
+   "difficulty": "easy",
+   "status": "core",
+   "reason": "universal"
+  },
+  {
+   "id": "C11",
+   "ascii": "h",
+   "ipa": "h",
+   "simple": "h",
+   "example": "house; Hindi ha",
+   "difficulty": "easy-med",
+   "status": "core",
+   "reason": "widespread; never contrastive finally"
+  },
+  {
+   "id": "C12",
+   "ascii": "c",
+   "ipa": "tʃ",
+   "simple": "ch",
+   "example": "church; Hindi cha; Spanish chico",
+   "difficulty": "easy",
+   "status": "core",
+   "reason": "present in 7/8 reference languages"
+  },
+  {
+   "id": "C13",
+   "ascii": "x",
+   "ipa": "ʃ",
+   "simple": "sh",
+   "example": "ship; Hindi sha; Mandarin sh/x",
+   "difficulty": "easy-med",
+   "status": "core",
+   "reason": "present in 7/8"
+  },
+  {
+   "id": "C14",
+   "ascii": "l",
+   "ipa": "l",
+   "simple": "l",
+   "example": "love",
+   "difficulty": "easy",
+   "status": "core",
+   "reason": "universal; l/r minimal pairs banned in lexicon"
+  },
+  {
+   "id": "C15",
+   "ascii": "r",
+   "ipa": "ɾ",
+   "simple": "tapped r",
+   "example": "Spanish pero; Hindi ra",
+   "difficulty": "medium",
+   "status": "core",
+   "reason": "single rhotic slot; any r-quality accepted"
+  },
+  {
+   "id": "C16",
+   "ascii": "w",
+   "ipa": "w",
+   "simple": "w",
+   "example": "water; Hindi va/wa",
+   "difficulty": "easy",
+   "status": "core",
+   "reason": "universal glide"
+  },
+  {
+   "id": "C17",
+   "ascii": "y",
+   "ipa": "j",
+   "simple": "y",
+   "example": "yes; Hindi ya",
+   "difficulty": "easy",
+   "status": "core",
+   "reason": "universal glide"
+  },
+  {
+   "id": "X01",
+   "ascii": "z",
+   "ipa": "z",
+   "simple": "z",
+   "example": "zoo; Hindi za",
+   "difficulty": "medium",
+   "status": "extended",
+   "reason": "science/loans; [s] substitution safe (s/z pairs banned)"
+  },
+  {
+   "id": "X02",
+   "ascii": "j",
+   "ipa": "dʒ",
+   "simple": "j",
+   "example": "jam; Hindi ja; Swahili jambo",
+   "difficulty": "medium",
+   "status": "extended",
+   "reason": "very common in loans/names"
+  },
+  {
+   "id": "X03",
+   "ascii": "v",
+   "ipa": "v",
+   "simple": "v",
+   "example": "voice; French vie",
+   "difficulty": "medium",
+   "status": "extended",
+   "reason": "added v0.2 for name/loan fidelity; [w] substitution always safe (v/w, b/v, f/v pairs banned)"
+  },
+  {
+   "id": "X04",
+   "ascii": "q",
+   "ipa": "ŋ",
+   "simple": "ng",
+   "example": "sing; Mandarin final -ng",
+   "difficulty": "medium",
+   "status": "extended",
+   "reason": "loans and precise transcription"
+  }
+ ],
+ "phonotactics": {
+  "syllable": "(C)V(n)",
+  "coda": [
+   "n"
+  ],
+  "clusters": false,
+  "diphthongs": false,
+  "tone": false,
+  "length": false,
+  "stress": "penultimate"
+ },
+ "dangerous_contrasts": [
+  [
+   "p",
+   "b"
+  ],
+  [
+   "t",
+   "d"
+  ],
+  [
+   "k",
+   "g"
+  ],
+  [
+   "f",
+   "v"
+  ],
+  [
+   "s",
+   "z"
+  ],
+  [
+   "c",
+   "j"
+  ],
+  [
+   "s",
+   "x"
+  ],
+  [
+   "l",
+   "r"
+  ],
+  [
+   "m",
+   "n"
+  ],
+  [
+   "w",
+   "v"
+  ],
+  [
+   "b",
+   "v"
+  ],
+  [
+   "e",
+   "i"
+  ],
+  [
+   "o",
+   "u"
+  ]
+ ]
+}

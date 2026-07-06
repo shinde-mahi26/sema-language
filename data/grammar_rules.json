@@ -1,0 +1,132 @@
+{
+ "spec": "sema-0.2.1",
+ "word_order": {
+  "clause": "SVO",
+  "modifier": "precedes head",
+  "adposition": "preposition",
+  "fixed": true
+ },
+ "particles": {
+  "tense": {
+   "past": "pa",
+   "present": "",
+   "future": "va"
+  },
+  "aspect": {
+   "perfect": "fin",
+   "progressive": "ho"
+  },
+  "mood": {
+   "conditional": "mu"
+  },
+  "negation": "no",
+  "question_final": "ka",
+  "imperative": "ye",
+  "polite_final": "po",
+  "passive": "ve",
+  "possessive_linker": "su",
+  "copula": "bi",
+  "order": [
+   "tense",
+   "aspect",
+   "mood",
+   "negation",
+   "VERB"
+  ]
+ },
+ "pronouns": {
+  "1sg": "mi",
+  "2sg": "tu",
+  "3sg": "li",
+  "refl": "sela",
+  "plural_rule": "add -ni: mini, tuni, lini"
+ },
+ "noun": {
+  "gender": null,
+  "case": null,
+  "articles": null,
+  "plural": "-ni (optional after numerals/quantifiers)"
+ },
+ "question_words": {
+  "what": "ke",
+  "who": "ke-huma",
+  "where": "ke-lo",
+  "when": "ke-kala",
+  "how": "ke-mo",
+  "why": "ke-pora"
+ },
+ "comparison": {
+  "more": "masa X den Y",
+  "less": "mena X den Y",
+  "equal": "tana X kon Y",
+  "superlative": "masa-de X"
+ },
+ "conditional": "si CLAUSE, RESULT; counterfactual adds mu",
+ "demonstratives": {
+  "this": "esa",
+  "that": "osa"
+ },
+ "conjunctions": {
+  "and": "e",
+  "or": "o",
+  "but": "ma",
+  "only": "peke",
+  "if": "si"
+ },
+ "prepositions": {
+  "in": "en",
+  "to": "a",
+  "from/of/by": "de",
+  "with": "kon",
+  "for": "pora",
+  "on": "sura",
+  "under": "suba",
+  "before": "ante",
+  "now(adv)": "nun"
+ },
+ "numerals": {
+  "0": "nula",
+  "1": "un",
+  "2": "dua",
+  "3": "san",
+  "4": "fo",
+  "5": "lima",
+  "6": "sita",
+  "7": "seti",
+  "8": "oto",
+  "9": "nina",
+  "10": "deka",
+  "100": "sento",
+  "1000": "kilo",
+  "1000000": "miliona",
+  "ordinal_suffix": "-ena",
+  "fraction": "X sur Y"
+ },
+ "suffixes": {
+  "-ni": "plural",
+  "-an": "agent/person",
+  "-lo": "place",
+  "-ila": "tool",
+  "-ia": "abstract (replaces final vowel)",
+  "-eta": "diminutive (replaces final vowel)",
+  "-ega": "augmentative (replaces final vowel)",
+  "-ada": "result/product",
+  "-ema": "tending-to",
+  "-ena": "ordinal"
+ },
+ "strict_profile": {
+  "header": "#strict",
+  "rules": [
+   "copula bi mandatory",
+   "no zero-derivation (explicit POS suffixes)",
+   "one referent per pronoun per clause",
+   "no idioms/metaphor/ellipsis",
+   "deontic map: musa=shall, saka=may, musa no=must-not, no musa=not-required",
+   "defined-term lock via kon isima «X»",
+   "quantifier scope left-to-right; peke (only) binds the immediately following constituent",
+   "numbers in digits with units",
+   "no politeness particle",
+   "aviation sub-profile Sema-Air: 300-word vocab + ridi readback"
+  ]
+ }
+}
