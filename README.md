@@ -18,7 +18,7 @@ Most writing systems and grammars accumulate irregularity: silent letters, mirro
 - **Sema Strict** is a machine-validatable subset for law, medicine, science, aviation, and contracts: mandatory copula, one referent per pronoun, a fixed deontic map (shall/may/must-not), digits-only numbers.
 - **Source-of-truth data files.** Every table in the specification is generated from `data/` by `tools/generate_tables.py`. Hand-editing a table in the Markdown is a spec violation; the data is the language.
 
-New here? Start with the reader-friendly writeup: **[ARTICLE.md](ARTICLE.md)**. Full design rationale, grammar, script construction, test results, adoption roadmap, and governance model: **[docs/sema-spec-v0.2.1.md](docs/sema-spec-v0.2.1.md)**. Academic-style summary: **[paper/sema-paper.md](paper/sema-paper.md)**. Quick reference: **[LANGUAGE_RULES.md](LANGUAGE_RULES.md)**.
+New here? Start with the reader-friendly writeup: **[ARTICLE.md](ARTICLE.md)**. Want to *say* it? See the **[Pronunciation guide](docs/PRONUNCIATION.md)** — how to pronounce every letter. Full design rationale, grammar, script construction, test results, adoption roadmap, and governance model: **[docs/sema-spec-v0.2.1.md](docs/sema-spec-v0.2.1.md)**. Academic-style summary: **[paper/sema-paper.md](paper/sema-paper.md)**. Quick reference: **[LANGUAGE_RULES.md](LANGUAGE_RULES.md)**.
 
 ## A taste of Sema
 
